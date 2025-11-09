@@ -1,0 +1,7 @@
+id  name      qty     price
+1   Mobile    1       10000
+2   Chair     2       1000
+3   Laptop    1       50000
+4   Shirt     5       2000
+5   Pant      5       3000
+              14      66000

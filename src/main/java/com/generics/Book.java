@@ -1,0 +1,31 @@
+package com.generics;
+
+/**
+ * Book.java
+ *
+ * @author Manokaran E (manokarane@nmsworks.co.in)
+ * @module com.generics
+ * @created Feb 11, 2025
+ */
+public class Book {
+    private String name;
+
+    public Book(String name) {
+        this.name = name;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    @Override
+    public String toString() {
+        return "Book{" +
+                "name='" + name + '\'' +
+                '}';
+    }
+}
